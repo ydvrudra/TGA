@@ -1,0 +1,11 @@
+# Ignore node_modules folders in both frontend and backend
+Frontend/node_modules/
+Backend/node_modules/
+
+# Optional: ignore logs, environment files, etc.
+*.log
+.env
+Frontend/vite-project/.env
+Backend/vite-project/.env
+
+
